@@ -1,5 +1,5 @@
 # bronchial-tree-analysis
-# Bronchial tree analysis from chest CT
+
 
 Code of the Master's thesis *Segmentation and Quantitative Analysis of the Bronchial Tree from Chest CT Scans* (University of Padova, 2026).
 
@@ -87,6 +87,4 @@ python -m pytest tests
 
 Use anonymous codes for all folders and files. Do not add images, masks, trees or result tables to this repository.
 
-## License
 
-MIT
